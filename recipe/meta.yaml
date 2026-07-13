@@ -1,4 +1,4 @@
-{% set version = "2.4.1" %}
+{% set version = "2.5.0" %}
 
 package:
   name: geopy
@@ -6,10 +6,10 @@ package:
 
 source:
   url: https://github.com/geopy/geopy/archive/{{ version }}.tar.gz
-  sha256: a231629d166b58b0d557fc453374374d1fe0f3aff205b34bd8196e62ec285c55
+  sha256: b4c5adc5189e792ec8d286f370d1328c7ec5532ba1b01f68999ed00db0138dc5
 
 build:
-  number: 2
+  number: 0
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
